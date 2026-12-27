@@ -12,7 +12,7 @@ series:
 series_part:
 facts: []
 location:
-image:
+image: /images/flower-bed.jpg
 image_alt:
 is_post:
 slug:
@@ -20,10 +20,12 @@ slug:
 
 Peas and spinach go into the ground first. They do not mind a cold night.
 
-![Sunflowers in a flower bed](</Flower bed.jpg>)
+![Sunflowers in a flower bed](/images/flower-bed.jpg)
 
 ## In April
 
 - carrots
 - beetroot
 - lettuce
+
+Our [planting plan](/files/planting-plan.pdf) shows where everything goes.
