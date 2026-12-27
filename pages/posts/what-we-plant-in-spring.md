@@ -1,0 +1,27 @@
+---
+title: What we plant in spring
+layout: pages/post.pug
+description: Which vegetables we sow first, and when.
+date: 2026-12-28
+updated:
+author:
+lead:
+tags:
+  - garden
+series:
+series_part:
+facts: []
+location:
+image:
+image_alt:
+is_post:
+slug:
+---
+
+Peas and spinach go into the ground first. They do not mind a cold night.
+
+## In April
+
+- carrots
+- beetroot
+- lettuce
