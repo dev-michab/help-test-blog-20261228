@@ -20,6 +20,8 @@ slug:
 
 Peas and spinach go into the ground first. They do not mind a cold night.
 
+![Sunflowers in a flower bed](</Flower bed.jpg>)
+
 ## In April
 
 - carrots
