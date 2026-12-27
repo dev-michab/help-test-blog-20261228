@@ -3,12 +3,12 @@ layout: pages/default.pug
 slug: about
 title: About
 description: Who writes this blog.
+lead: The people behind this blog
 ---
 
 ## Who writes here
 
-Tell your readers who you are and what you write about. This page is
-`pages/about.md`; the menu links it from `config/navigation.yaml`.
+We are a small team that writes about our garden. Every month we show what we planted, what grew and what did not.
 
 ## Contact
 
