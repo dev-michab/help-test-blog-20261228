@@ -14,5 +14,3 @@ We are a small team that writes about our garden. Every month we show what we pl
 
 Say how readers can reach you, for example by email or on the social profile
 linked in the footer.
-
-Visitors are welcome on Saturdays.
