@@ -29,3 +29,5 @@ Peas and spinach go into the ground first. They do not mind a cold night.
 - lettuce
 
 Our [planting plan](/files/planting-plan.pdf) shows where everything goes.
+
+In May we add beans.
