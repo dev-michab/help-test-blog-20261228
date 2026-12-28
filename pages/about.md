@@ -1,7 +1,7 @@
 ---
 layout: pages/default.pug
 slug: about
-title: About
+title: About us
 description: Who writes this blog.
 lead: The people behind this garden blog
 ---
