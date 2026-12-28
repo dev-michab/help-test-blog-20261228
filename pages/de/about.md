@@ -4,7 +4,7 @@ lang: de
 slug: about
 title: Über uns
 description: Wer dieses Blog schreibt.
-lead: Die Menschen hinter diesem Blog
+lead: Die Menschen hinter diesem Gartenblog
 ---
 
 ## Wer hier schreibt
@@ -13,4 +13,4 @@ Wir sind ein kleines Team und schreiben über unseren Garten. Jeden Monat zeigen
 
 ## Kontakt
 
-Schreiben Sie uns eine E-Mail.
+Schreiben Sie uns eine E-Mail. Wir antworten innerhalb einer Woche.

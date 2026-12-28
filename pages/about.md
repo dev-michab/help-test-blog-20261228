@@ -3,7 +3,7 @@ layout: pages/default.pug
 slug: about
 title: About
 description: Who writes this blog.
-lead: The people behind this blog
+lead: The people behind this garden blog
 ---
 
 ## Who writes here
@@ -12,5 +12,4 @@ We are a small team that writes about our garden. Every month we show what we pl
 
 ## Contact
 
-Say how readers can reach you, for example by email or on the social profile
-linked in the footer.
+Write us an email. We answer within a week.
