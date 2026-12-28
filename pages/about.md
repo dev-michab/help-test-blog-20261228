@@ -8,7 +8,7 @@ lead: The people behind this blog
 
 ## Who writes here
 
-We are a small team that writes about our garden. Every month we show what we planted, what grew and what did not.
+We are a small team that writes about our garden. We write when we find the time.
 
 ## Contact
 
