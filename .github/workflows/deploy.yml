@@ -52,7 +52,7 @@ jobs:
                   restore-keys: nera-cache-
 
             - name: Render site
-              run: npm run biuld
+              run: npm run build
 
             - name: Upload the built site
               uses: actions/upload-pages-artifact@v5
