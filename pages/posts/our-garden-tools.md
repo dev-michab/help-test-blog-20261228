@@ -25,3 +25,4 @@ We use it every week, from March to November.
 ## The watering can
 
 Ten litres, and always full in July.
+In winter we clean and oil all of them.
