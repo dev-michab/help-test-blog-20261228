@@ -2,7 +2,7 @@
 layout: pages/default.pug
 slug: about
 title: About us
-description: Who writes this blog and how to reach us.
+description: Who writes this blog, and how to reach us by email.
 lead: The people behind this garden blog
 ---
 
