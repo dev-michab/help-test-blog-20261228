@@ -16,6 +16,7 @@ image: /images/flower-bed.jpg
 image_alt:
 is_post:
 slug:
+plan: /files/planting-plan.pdf
 ---
 
 Peas and spinach go into the ground first. They do not mind a cold night.
