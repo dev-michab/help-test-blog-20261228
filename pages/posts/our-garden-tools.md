@@ -26,3 +26,4 @@ We use it every week, from March to November.
 
 Ten litres, and always full in July.
 In winter we clean and oil all of them.
+They hang in the shed.
