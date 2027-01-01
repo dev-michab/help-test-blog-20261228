@@ -21,7 +21,7 @@ plan: /files/planting-plan.pdf
 
 Peas and spinach go into the ground first. They do not mind a cold night.
 
-![Sunflowers in a flower bed](/images/flower-bed.jpg)
+![Sunflowers in a flower bed](/images/garden-shed.jpg)
 
 ## In April
 
