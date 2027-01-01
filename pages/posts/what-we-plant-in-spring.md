@@ -32,3 +32,5 @@ Peas and spinach go into the ground first. They do not mind a cold night.
 Our [planting plan](/files/planting-plan.pdf) shows where everything goes.
 
 In May we add beans.
+
+Ask for garden-shed.jpg if you want to print our shed.
